@@ -54,9 +54,29 @@ I'm a computer science student working towards a career in **cybersecurity**. I 
       <a href="https://github.com/pranjaltripathi684-wq/VaultLedger"><b>Code</b></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/pranjaltripathi684-wq/blazectl">
+        <img src="https://raw.githubusercontent.com/pranjaltripathi684-wq/blazectl/main/docs/screenshots/buttons.png" alt="BLAZE Control button mapping screen"/>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖱️ BLAZE Control (blazectl)</h3>
+      <p>My gaming mouse's software was Windows-only and buggy, so I <b>reverse-engineered its undocumented USB protocol</b> and built an open-source configurator for Windows, Linux and the browser (WebHID). It handles buttons, macros, DPI, polling and RGB, and adds per-app profiles, an on-screen DPI popup and a security alert light. <code>blazectl audit</code> checks the mouse's stored macros for <b>keystroke-injection</b> payloads.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/USB%20HID-reverse%20engineered-E8333F?style=flat-square"/>
+        <img src="https://img.shields.io/badge/WebHID-4FD1C5?style=flat-square"/>
+        <img src="https://img.shields.io/badge/GPL--3.0-blue?style=flat-square"/>
+      </p>
+      <a href="https://pranjaltripathi684-wq.github.io/blazectl/"><b>▶ Try in browser</b></a> &nbsp;·&nbsp;
+      <a href="https://github.com/pranjaltripathi684-wq/blazectl/releases/latest"><b>Download</b></a> &nbsp;·&nbsp;
+      <a href="https://github.com/pranjaltripathi684-wq/blazectl"><b>Code</b></a>
+    </td>
+  </tr>
 </table>
 
-> Both demos open in one click with sample data, with no sign-up needed.
+> The AEGIS and VaultLedger demos open in one click with sample data, with no sign-up needed.
 
 ## 🧰 Tech stack
 

@@ -74,9 +74,41 @@ I'm a computer science student working towards a career in **cybersecurity**. I 
       <a href="https://github.com/pranjaltripathi684-wq/blazectl"><b>Code</b></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/pranjaltripathi684-wq/bulkhead-agent">
+        <img src="https://raw.githubusercontent.com/pranjaltripathi684-wq/bulkhead-agent/main/docs/redteam-chart.svg" alt="Bulkhead-agent red-team results by defence level"/>
+      </a>
+      <h3>🧱 Bulkhead-agent</h3>
+      <p>A personal, secure-by-design AI agent for Linux. A local LLM (Ollama) turns a plain-language goal into tool calls, and it is built on the assumption that the model <b>will</b> be fooled by prompt injection: every call passes a YAML policy engine, signed task scopes and taint tracking, shell commands run in a bubblewrap/Docker sandbox, and everything lands in a <b>hash-chained, signed audit log</b>. Against 34 red-team attacks, the full defences stop <b>all 34</b> unattended.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MCP-6E56CF?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Sandbox-bubblewrap%20%7C%20Docker-2496ED?style=flat-square"/>
+      </p>
+      <a href="https://github.com/pranjaltripathi684-wq/bulkhead-agent/blob/main/docs/redteam-report.md"><b>Red-team report</b></a> &nbsp;·&nbsp;
+      <a href="https://github.com/pranjaltripathi684-wq/bulkhead-agent"><b>Code</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://triagelens-rho.vercel.app">
+        <img src="https://raw.githubusercontent.com/pranjaltripathi684-wq/triagelens/main/docs/screenshots/incident-queue.png" alt="TriageLens incident queue"/>
+      </a>
+      <h3>🔎 TriageLens</h3>
+      <p>An offline SOC triage engine for Windows Sysmon and Security logs. It normalises events into SQLite, runs 21 curated <b>Sigma rules</b> with my own matcher, maps alerts to <b>MITRE ATT&amp;CK</b> with process trees, groups them into severity-ranked incidents and writes evidence-checked summaries with a local LLM. On the OTRF attack datasets it detects <b>16 of 20</b> scenarios and resisted <b>10 of 10</b> log-borne prompt injections.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Sigma-1f6feb?style=flat-square"/>
+        <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-E8333F?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+      </p>
+      <a href="https://triagelens-rho.vercel.app"><b>▶ Live demo</b></a> &nbsp;·&nbsp;
+      <a href="https://github.com/pranjaltripathi684-wq/triagelens"><b>Code</b></a>
+    </td>
+  </tr>
 </table>
 
-> The AEGIS and VaultLedger demos open in one click with sample data, with no sign-up needed.
+> The AEGIS, VaultLedger and TriageLens demos open in one click with sample data, with no sign-up needed.
 
 ## 🧰 Tech stack
 

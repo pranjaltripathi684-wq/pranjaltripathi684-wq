@@ -13,7 +13,7 @@
 
 I'm a computer science student at **Lokmanya Tilak College of Engineering** (2025–2029), working towards a career in **cybersecurity**. I build real, working tools rather than toy apps, and most of them sit where **security, backend engineering and AI** meet: detecting threats, explaining them, and making AI systems that are hard to misuse.
 
-| | |
+| Area | What I work on |
 | --- | --- |
 | 🛡️ **Security** | Threat detection and triage, digital forensics, application security, network fundamentals and reconnaissance on Kali Linux |
 | 🤖 **Secure AI** | Local LLM agents, prompt-injection defences, sandboxing, red-teaming my own systems |

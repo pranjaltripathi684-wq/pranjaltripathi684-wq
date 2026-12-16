@@ -109,7 +109,7 @@ I'm a computer science student working towards a career in **cybersecurity**. I 
 ## 🔭 Currently
 
 - 🧠 **Learning:** RAG and LLM agents, and going deeper into network security
-- 🛠️ **Building:** a personal agentic OS (a local AI agent runtime for Linux) and a first-person 3D horror game in Three.js
+- 🛠️ **Building:** [Bulkhead-agent](https://github.com/pranjaltripathi684-wq/bulkhead-agent), a secure-by-design local AI agent for Linux, and a first-person 3D horror game in Three.js
 - 🌱 **Next:** contributing to open-source security tools
 
 ## 📫 Get in touch

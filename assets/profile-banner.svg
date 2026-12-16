@@ -51,7 +51,6 @@
   <text x="64" y="86" class="mono" font-size="17" fill="#22d3ee">~$ whoami</text>
   <text x="62" y="146" class="sans" font-size="54" font-weight="700" fill="#e6edf6">Pranjal Tripathi</text>
   <rect x="64" y="164" width="96" height="4" rx="2" fill="url(#accent)"/>
-  <text x="64" y="204" class="sans" font-size="21" fill="#9fb0c6">Cybersecurity  ·  Backend engineering  ·  AI-powered tools</text>
-  <text x="64" y="246" class="mono" font-size="16" fill="#5f7591">building things that defend, detect and explain</text>
-  <rect x="532" y="232" width="10" height="18" fill="#22d3ee" class="cursor"/>
+  <text x="64" y="204" class="sans" font-size="21" fill="#9fb0c6">Cybersecurity  ·  Secure AI systems  ·  Backend engineering</text>
+  <text x="64" y="246" class="mono" font-size="16" fill="#5f7591">CSE @ LTCE, Mumbai · building tools that defend, detect and explain<tspan class="cursor" fill="#22d3ee" dx="6">▋</tspan></text>
 </svg>
